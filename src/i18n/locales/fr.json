@@ -1,0 +1,162 @@
+{
+  "app": {
+    "title": "AquaInsight",
+    "description": "Plateforme d'Analyse de la Qualité de l'Eau"
+  },
+  "navigation": {
+    "dashboard": "Tableau de Bord",
+    "analysis": "Analyse",
+    "learning": "Apprentissage",
+    "liveMonitor": "Moniteur en Direct",
+    "settings": "Paramètres",
+    "login": "Connexion"
+  },
+  "dashboard": {
+    "title": "Tableau de Bord Qualité de l'Eau",
+    "subtitle": "Surveillance et analyse en temps réel des paramètres de qualité de l'eau",
+    "welcome": "Bienvenue sur AquaInsight",
+    "metrics": {
+      "waterQualityScore": "Score de Qualité de l'Eau",
+      "totalSamples": "Échantillons Totaux",
+      "alertsThisWeek": "Alertes Cette Semaine",
+      "analysisReports": "Rapports d'Analyse"
+    },
+    "quickActions": {
+      "title": "Actions Rapides",
+      "uploadWaterData": {
+        "title": "Télécharger Données de l'Eau",
+        "description": "Analysez vos échantillons de qualité de l'eau"
+      },
+      "viewLiveData": {
+        "title": "Voir Données en Direct",
+        "description": "Surveillez les paramètres de l'eau en temps réel"
+      },
+      "learningCenter": {
+        "title": "Centre d'Apprentissage",
+        "description": "Élargissez vos connaissances sur la qualité de l'eau"
+      }
+    },
+    "recentActivity": {
+      "title": "Activité Récente",
+      "noActivity": "Aucune activité récente à afficher"
+    },
+    "viewAll": "Voir Tout",
+    "getStarted": "Commencer"
+  },
+  "analysis": {
+    "title": "Analyse de la Qualité de l'Eau",
+    "subtitle": "Téléchargez et analysez vos données de qualité de l'eau",
+    "uploadData": {
+      "title": "Télécharger Données",
+      "selectFile": "Sélectionner un fichier à télécharger",
+      "dragDrop": "ou glisser-déposer",
+      "supportedFormats": "Formats supportés: CSV, Excel, JSON",
+      "browse": "Parcourir Fichiers",
+      "upload": "Télécharger et Analyser"
+    },
+    "historicalData": {
+      "title": "Données Historiques",
+      "selectYear": "Sélectionner Année",
+      "parameters": {
+        "ph": "Niveau pH",
+        "tds": "Solides Dissous Totaux (ppm)",
+        "turbidity": "Turbidité (NTU)",
+        "chlorine": "Chlore (mg/L)"
+      },
+      "downloadReport": "Télécharger Rapport"
+    },
+    "trends": {
+      "title": "Tendances et Perspectives",
+      "viewChart": "Voir Graphique"
+    }
+  },
+  "learning": {
+    "title": "Centre d'Apprentissage",
+    "subtitle": "Élargissez vos connaissances sur les tests et l'analyse de la qualité de l'eau",
+    "modules": {
+      "basics": {
+        "title": "Bases de la Qualité de l'Eau",
+        "description": "Apprenez les fondamentaux des paramètres de qualité de l'eau"
+      },
+      "testing": {
+        "title": "Méthodes de Test",
+        "description": "Comprenez différentes techniques de test de l'eau"
+      },
+      "interpretation": {
+        "title": "Interprétation des Données",
+        "description": "Comment lire et comprendre les résultats des tests"
+      },
+      "treatment": {
+        "title": "Solutions de Traitement",
+        "description": "Options de traitement de l'eau et recommandations"
+      }
+    },
+    "startLearning": "Commencer l'Apprentissage",
+    "continue": "Continuer",
+    "completed": "Terminé"
+  },
+  "liveData": {
+    "title": "Moniteur de Données en Direct",
+    "subtitle": "Surveillance de la qualité de l'eau en temps réel",
+    "currentReadings": "Lectures Actuelles",
+    "lastUpdated": "Dernière mise à jour",
+    "alerts": {
+      "title": "Alertes Actives",
+      "noAlerts": "Aucune alerte active"
+    }
+  },
+  "settings": {
+    "title": "Paramètres",
+    "subtitle": "Gérez votre compte et les préférences de l'application",
+    "sections": {
+      "account": "Paramètres du Compte",
+      "notifications": "Notifications",
+      "dataExport": "Exportation de Données",
+      "language": "Langue"
+    },
+    "language": {
+      "title": "Préférences de Langue",
+      "description": "Sélectionnez votre langue préférée",
+      "current": "Langue Actuelle"
+    },
+    "save": "Sauvegarder Modifications",
+    "cancel": "Annuler"
+  },
+  "login": {
+    "title": "Connexion",
+    "subtitle": "Accédez à votre tableau de bord qualité de l'eau",
+    "email": "Email",
+    "password": "Mot de Passe",
+    "signIn": "Se Connecter",
+    "forgotPassword": "Mot de passe oublié?",
+    "noAccount": "Vous n'avez pas de compte?",
+    "signUp": "S'inscrire"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès",
+    "cancel": "Annuler",
+    "save": "Sauvegarder",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "close": "Fermer",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "export": "Exporter",
+    "import": "Importer",
+    "refresh": "Actualiser"
+  },
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch",
+    "pt": "Português"
+  }
+}

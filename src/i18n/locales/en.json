@@ -1,0 +1,161 @@
+{
+  "app": {
+    "title": "Nero Square",
+    "description": "Water Quality Analysis Platform"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "analysis": "Analysis",
+    "learning": "Learning",
+    "liveMonitor": "Live Monitor",
+    "settings": "Settings",
+    "login": "Login"
+  },
+  "dashboard": {
+    "title": "Water Quality Dashboard",
+    "subtitle": "Real-time monitoring and analysis of water quality parameters",
+    "welcome": "Welcome to Nero Square",
+    "metrics": {
+      "waterQualityScore": "Water Quality Score",
+      "totalSamples": "Total Samples",
+      "alertsThisWeek": "Alerts This Week",
+      "analysisReports": "Analysis Reports"
+    },
+    "quickActions": {
+      "title": "Quick Actions",
+      "uploadWaterData": {
+        "title": "Upload Water Data",
+        "description": "Analyze your water quality samples"
+      },
+      "viewLiveData": {
+        "title": "View Live Data",
+        "description": "Monitor real-time water parameters"
+      },
+      "learningCenter": {
+        "title": "Learning Center",
+        "description": "Expand your water quality knowledge"
+      }
+    },
+    "recentActivity": {
+      "title": "Recent Activity",
+      "noActivity": "No recent activity to display"
+    },
+    "viewAll": "View All",
+    "getStarted": "Get Started"
+  },
+  "analysis": {
+    "title": "Water Quality Analysis",
+    "subtitle": "Analyze water quality trends and generate reports",
+    "uploadData": {
+      "title": "Upload Data",
+      "selectFile": "Select a file to upload",
+      "dragDrop": "or drag and drop",
+      "supportedFormats": "Supported formats: CSV, Excel, JSON",
+      "browse": "Browse Files",
+      "upload": "Upload & Analyze"
+    },
+    "historicalData": {
+      "title": "Historical Data",
+      "selectYear": "Select Year",
+      "parameters": {
+        "ph": "pH Level",
+        "tds": "Total Dissolved Solids (ppm)",
+        "turbidity": "Turbidity (NTU)",
+        "chlorine": "Chlorine (mg/L)"
+      },
+      "downloadReport": "Download Report"
+    },
+    "trends": {
+      "title": "Trends & Insights",
+      "viewChart": "View Chart"
+    }
+  },
+  "learning": {
+    "title": "Learning Center",
+    "subtitle": "Expand your knowledge about water quality testing and analysis",
+    "modules": {
+      "basics": {
+        "title": "Water Quality Basics",
+        "description": "Learn the fundamentals of water quality parameters"
+      },
+      "testing": {
+        "title": "Testing Methods",
+        "description": "Understand different water testing techniques"
+      },
+      "interpretation": {
+        "title": "Data Interpretation",
+        "description": "How to read and understand test results"
+      },
+      "treatment": {
+        "title": "Treatment Solutions",
+        "description": "Water treatment options and recommendations"
+      }
+    },
+    "startLearning": "Start Learning",
+    "continue": "Continue",
+    "completed": "Completed"
+  },
+  "liveData": {
+    "title": "Live Data Monitor",
+    "subtitle": "Real-time water quality monitoring",
+    "currentReadings": "Current Readings",
+    "lastUpdated": "Last updated",
+    "alerts": {
+      "title": "Active Alerts",
+      "noAlerts": "No active alerts"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "subtitle": "Manage your account and application preferences",
+    "sections": {
+      "account": "Account Settings",
+      "notifications": "Notifications",
+      "dataExport": "Data Export",
+      "language": "Language"
+    },
+    "language": {
+      "title": "Language Preferences",
+      "description": "Select your preferred language",
+      "current": "Current Language"
+    },
+    "save": "Save Changes",
+    "cancel": "Cancel"
+  },
+  "login": {
+    "title": "Login",
+    "subtitle": "Access your water quality dashboard",
+    "email": "Email",
+    "password": "Password",
+    "signIn": "Sign In",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign Up"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "export": "Export",
+    "import": "Import",
+    "refresh": "Refresh"
+  },
+  "languages": {
+    "en": "English",
+    "as": "অসমীয়া",
+    "bn": "বাংলা",
+    "hi": "हिन्दी"
+  }
+}

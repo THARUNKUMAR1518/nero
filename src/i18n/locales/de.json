@@ -1,0 +1,162 @@
+{
+  "app": {
+    "title": "AquaInsight",
+    "description": "Wasserqualitäts-Analyseplattform"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "analysis": "Analyse",
+    "learning": "Lernen",
+    "liveMonitor": "Live-Monitor",
+    "settings": "Einstellungen",
+    "login": "Anmelden"
+  },
+  "dashboard": {
+    "title": "Wasserqualitäts-Dashboard",
+    "subtitle": "Echtzeitüberwachung und Analyse von Wasserqualitätsparametern",
+    "welcome": "Willkommen bei AquaInsight",
+    "metrics": {
+      "waterQualityScore": "Wasserqualitäts-Score",
+      "totalSamples": "Gesamtproben",
+      "alertsThisWeek": "Warnungen Diese Woche",
+      "analysisReports": "Analyseberichte"
+    },
+    "quickActions": {
+      "title": "Schnellaktionen",
+      "uploadWaterData": {
+        "title": "Wasserdaten Hochladen",
+        "description": "Analysieren Sie Ihre Wasserqualitätsproben"
+      },
+      "viewLiveData": {
+        "title": "Live-Daten Anzeigen",
+        "description": "Überwachen Sie Wasserparameter in Echtzeit"
+      },
+      "learningCenter": {
+        "title": "Lernzentrum",
+        "description": "Erweitern Sie Ihr Wissen über Wasserqualität"
+      }
+    },
+    "recentActivity": {
+      "title": "Kürzliche Aktivität",
+      "noActivity": "Keine kürzliche Aktivität anzuzeigen"
+    },
+    "viewAll": "Alle Anzeigen",
+    "getStarted": "Loslegen"
+  },
+  "analysis": {
+    "title": "Wasserqualitätsanalyse",
+    "subtitle": "Laden Sie Ihre Wasserqualitätsdaten hoch und analysieren Sie sie",
+    "uploadData": {
+      "title": "Daten Hochladen",
+      "selectFile": "Wählen Sie eine Datei zum Hochladen",
+      "dragDrop": "oder per Drag & Drop",
+      "supportedFormats": "Unterstützte Formate: CSV, Excel, JSON",
+      "browse": "Dateien Durchsuchen",
+      "upload": "Hochladen & Analysieren"
+    },
+    "historicalData": {
+      "title": "Historische Daten",
+      "selectYear": "Jahr Auswählen",
+      "parameters": {
+        "ph": "pH-Wert",
+        "tds": "Gelöste Gesamtfeststoffe (ppm)",
+        "turbidity": "Trübung (NTU)",
+        "chlorine": "Chlor (mg/L)"
+      },
+      "downloadReport": "Bericht Herunterladen"
+    },
+    "trends": {
+      "title": "Trends & Erkenntnisse",
+      "viewChart": "Diagramm Anzeigen"
+    }
+  },
+  "learning": {
+    "title": "Lernzentrum",
+    "subtitle": "Erweitern Sie Ihr Wissen über Wasserqualitätsprüfung und -analyse",
+    "modules": {
+      "basics": {
+        "title": "Wasserqualitäts-Grundlagen",
+        "description": "Lernen Sie die Grundlagen der Wasserqualitätsparameter"
+      },
+      "testing": {
+        "title": "Testmethoden",
+        "description": "Verstehen Sie verschiedene Wassertesttechniken"
+      },
+      "interpretation": {
+        "title": "Dateninterpretation",
+        "description": "Wie man Testergebnisse liest und versteht"
+      },
+      "treatment": {
+        "title": "Behandlungslösungen",
+        "description": "Wasserbehandlungsoptionen und Empfehlungen"
+      }
+    },
+    "startLearning": "Lernen Beginnen",
+    "continue": "Fortsetzen",
+    "completed": "Abgeschlossen"
+  },
+  "liveData": {
+    "title": "Live-Daten Monitor",
+    "subtitle": "Echtzeitüberwachung der Wasserqualität",
+    "currentReadings": "Aktuelle Messwerte",
+    "lastUpdated": "Zuletzt aktualisiert",
+    "alerts": {
+      "title": "Aktive Warnungen",
+      "noAlerts": "Keine aktiven Warnungen"
+    }
+  },
+  "settings": {
+    "title": "Einstellungen",
+    "subtitle": "Verwalten Sie Ihr Konto und Anwendungseinstellungen",
+    "sections": {
+      "account": "Kontoeinstellungen",
+      "notifications": "Benachrichtigungen",
+      "dataExport": "Datenexport",
+      "language": "Sprache"
+    },
+    "language": {
+      "title": "Spracheinstellungen",
+      "description": "Wählen Sie Ihre bevorzugte Sprache",
+      "current": "Aktuelle Sprache"
+    },
+    "save": "Änderungen Speichern",
+    "cancel": "Abbrechen"
+  },
+  "login": {
+    "title": "Anmelden",
+    "subtitle": "Zugriff auf Ihr Wasserqualitäts-Dashboard",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "signIn": "Anmelden",
+    "forgotPassword": "Passwort vergessen?",
+    "noAccount": "Haben Sie kein Konto?",
+    "signUp": "Registrieren"
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "success": "Erfolg",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "view": "Anzeigen",
+    "close": "Schließen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "previous": "Vorherige",
+    "search": "Suchen",
+    "filter": "Filtern",
+    "sort": "Sortieren",
+    "export": "Exportieren",
+    "import": "Importieren",
+    "refresh": "Aktualisieren"
+  },
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch",
+    "pt": "Português"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "app": {
+    "title": "AquaInsight",
+    "description": "Plataforma de Análisis de Calidad del Agua"
+  },
+  "navigation": {
+    "dashboard": "Panel de Control",
+    "analysis": "Análisis",
+    "learning": "Aprendizaje",
+    "liveMonitor": "Monitor en Vivo",
+    "settings": "Configuración",
+    "login": "Iniciar Sesión"
+  },
+  "dashboard": {
+    "title": "Panel de Calidad del Agua",
+    "subtitle": "Monitoreo y análisis en tiempo real de parámetros de calidad del agua",
+    "welcome": "Bienvenido a AquaInsight",
+    "metrics": {
+      "waterQualityScore": "Puntuación de Calidad del Agua",
+      "totalSamples": "Muestras Totales",
+      "alertsThisWeek": "Alertas Esta Semana",
+      "analysisReports": "Reportes de Análisis"
+    },
+    "quickActions": {
+      "title": "Acciones Rápidas",
+      "uploadWaterData": {
+        "title": "Subir Datos del Agua",
+        "description": "Analiza tus muestras de calidad del agua"
+      },
+      "viewLiveData": {
+        "title": "Ver Datos en Vivo",
+        "description": "Monitorea parámetros del agua en tiempo real"
+      },
+      "learningCenter": {
+        "title": "Centro de Aprendizaje",
+        "description": "Amplía tu conocimiento sobre calidad del agua"
+      }
+    },
+    "recentActivity": {
+      "title": "Actividad Reciente",
+      "noActivity": "No hay actividad reciente para mostrar"
+    },
+    "viewAll": "Ver Todo",
+    "getStarted": "Comenzar"
+  },
+  "analysis": {
+    "title": "Análisis de Calidad del Agua",
+    "subtitle": "Sube y analiza tus datos de calidad del agua",
+    "uploadData": {
+      "title": "Subir Datos",
+      "selectFile": "Selecciona un archivo para subir",
+      "dragDrop": "o arrastra y suelta",
+      "supportedFormats": "Formatos soportados: CSV, Excel, JSON",
+      "browse": "Explorar Archivos",
+      "upload": "Subir y Analizar"
+    },
+    "historicalData": {
+      "title": "Datos Históricos",
+      "selectYear": "Seleccionar Año",
+      "parameters": {
+        "ph": "Nivel de pH",
+        "tds": "Sólidos Disueltos Totales (ppm)",
+        "turbidity": "Turbidez (NTU)",
+        "chlorine": "Cloro (mg/L)"
+      },
+      "downloadReport": "Descargar Reporte"
+    },
+    "trends": {
+      "title": "Tendencias y Perspectivas",
+      "viewChart": "Ver Gráfico"
+    }
+  },
+  "learning": {
+    "title": "Centro de Aprendizaje",
+    "subtitle": "Amplía tu conocimiento sobre pruebas y análisis de calidad del agua",
+    "modules": {
+      "basics": {
+        "title": "Fundamentos de Calidad del Agua",
+        "description": "Aprende los fundamentos de los parámetros de calidad del agua"
+      },
+      "testing": {
+        "title": "Métodos de Prueba",
+        "description": "Comprende diferentes técnicas de prueba del agua"
+      },
+      "interpretation": {
+        "title": "Interpretación de Datos",
+        "description": "Cómo leer y entender los resultados de las pruebas"
+      },
+      "treatment": {
+        "title": "Soluciones de Tratamiento",
+        "description": "Opciones de tratamiento del agua y recomendaciones"
+      }
+    },
+    "startLearning": "Comenzar Aprendizaje",
+    "continue": "Continuar",
+    "completed": "Completado"
+  },
+  "liveData": {
+    "title": "Monitor de Datos en Vivo",
+    "subtitle": "Monitoreo de calidad del agua en tiempo real",
+    "currentReadings": "Lecturas Actuales",
+    "lastUpdated": "Última actualización",
+    "alerts": {
+      "title": "Alertas Activas",
+      "noAlerts": "No hay alertas activas"
+    }
+  },
+  "settings": {
+    "title": "Configuración",
+    "subtitle": "Gestiona tu cuenta y preferencias de la aplicación",
+    "sections": {
+      "account": "Configuración de Cuenta",
+      "notifications": "Notificaciones",
+      "dataExport": "Exportación de Datos",
+      "language": "Idioma"
+    },
+    "language": {
+      "title": "Preferencias de Idioma",
+      "description": "Selecciona tu idioma preferido",
+      "current": "Idioma Actual"
+    },
+    "save": "Guardar Cambios",
+    "cancel": "Cancelar"
+  },
+  "login": {
+    "title": "Iniciar Sesión",
+    "subtitle": "Accede a tu panel de calidad del agua",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "signIn": "Iniciar Sesión",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "noAccount": "¿No tienes una cuenta?",
+    "signUp": "Registrarse"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "close": "Cerrar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "export": "Exportar",
+    "import": "Importar",
+    "refresh": "Actualizar"
+  },
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch",
+    "pt": "Português"
+  }
+}

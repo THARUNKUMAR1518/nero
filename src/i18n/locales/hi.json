@@ -1,0 +1,161 @@
+{
+  "app": {
+    "title": "Nero Square",
+    "description": "जल गुणवत्ता विश्लेषण प्लेटफॉर्म"
+  },
+  "navigation": {
+    "dashboard": "डैशबोर्ड",
+    "analysis": "विश्लेषण",
+    "learning": "सीखना",
+    "liveMonitor": "लाइव मॉनिटर",
+    "settings": "सेटिंग्स",
+    "login": "लॉगिन"
+  },
+  "dashboard": {
+    "title": "जल गुणवत्ता डैशबोर्ड",
+    "subtitle": "जल गुणवत्ता मापदंडों की वास्तविक समय निगरानी और विश्लेषण",
+    "welcome": "Nero Square में आपका स्वागत है",
+    "metrics": {
+      "waterQualityScore": "जल गुणवत्ता स्कोर",
+      "totalSamples": "कुल नमूने",
+      "alertsThisWeek": "इस सप्ताह की चेतावनियां",
+      "analysisReports": "विश्लेषण रिपोर्ट"
+    },
+    "quickActions": {
+      "title": "त्वरित कार्य",
+      "uploadWaterData": {
+        "title": "जल डेटा अपलोड करें",
+        "description": "अपने जल गुणवत्ता नमूनों का विश्लेषण करें"
+      },
+      "viewLiveData": {
+        "title": "लाइव डेटा देखें",
+        "description": "वास्तविक समय में जल मापदंडों की निगरानी करें"
+      },
+      "learningCenter": {
+        "title": "शिक्षा केंद्र",
+        "description": "जल गुणवत्ता के बारे में अपना ज्ञान बढ़ाएं"
+      }
+    },
+    "recentActivity": {
+      "title": "हाल की गतिविधि",
+      "noActivity": "प्रदर्शित करने के लिए कोई हाल की गतिविधि नहीं"
+    },
+    "viewAll": "सभी देखें",
+    "getStarted": "शुरू करें"
+  },
+  "analysis": {
+    "title": "जल गुणवत्ता विश्लेषण",
+    "subtitle": "जल गुणवत्ता के रुझान का विश्लेषण करें और रिपोर्ट तैयार करें",
+    "uploadData": {
+      "title": "डेटा अपलोड करें",
+      "selectFile": "अपलोड करने के लिए एक फ़ाइल चुनें",
+      "dragDrop": "या खींचें और छोड़ें",
+      "supportedFormats": "समर्थित प्रारूप: CSV, Excel, JSON",
+      "browse": "फ़ाइलें ब्राउज़ करें",
+      "upload": "अपलोड और विश्लेषण करें"
+    },
+    "historicalData": {
+      "title": "ऐतिहासिक डेटा",
+      "selectYear": "वर्ष चुनें",
+      "parameters": {
+        "ph": "pH स्तर",
+        "tds": "कुल घुलित ठोस (ppm)",
+        "turbidity": "मैलापन (NTU)",
+        "chlorine": "क्लोरीन (mg/L)"
+      },
+      "downloadReport": "रिपोर्ट डाउनलोड करें"
+    },
+    "trends": {
+      "title": "रुझान और अंतर्दृष्टि",
+      "viewChart": "चार्ट देखें"
+    }
+  },
+  "learning": {
+    "title": "शिक्षा केंद्र",
+    "subtitle": "जल गुणवत्ता परीक्षण और विश्लेषण के बारे में अपना ज्ञान बढ़ाएं",
+    "modules": {
+      "basics": {
+        "title": "जल गुणवत्ता मूल बातें",
+        "description": "जल गुणवत्ता मापदंडों की मूल बातें सीखें"
+      },
+      "testing": {
+        "title": "परीक्षण विधियां",
+        "description": "विभिन्न जल परीक्षण तकनीकों को समझें"
+      },
+      "interpretation": {
+        "title": "डेटा व्याख्या",
+        "description": "परीक्षण परिणामों को कैसे पढ़ें और समझें"
+      },
+      "treatment": {
+        "title": "उपचार समाधान",
+        "description": "जल उपचार विकल्प और सिफारिशें"
+      }
+    },
+    "startLearning": "सीखना शुरू करें",
+    "continue": "जारी रखें",
+    "completed": "पूर्ण"
+  },
+  "liveData": {
+    "title": "लाइव डेटा मॉनिटर",
+    "subtitle": "वास्तविक समय जल गुणवत्ता निगरानी",
+    "currentReadings": "वर्तमान रीडिंग",
+    "lastUpdated": "अंतिम अपडेट",
+    "alerts": {
+      "title": "सक्रिय चेतावनियां",
+      "noAlerts": "कोई सक्रिय चेतावनी नहीं"
+    }
+  },
+  "settings": {
+    "title": "सेटिंग्स",
+    "subtitle": "अपने खाते और एप्लिकेशन प्राथमिकताओं का प्रबंधन करें",
+    "sections": {
+      "account": "खाता सेटिंग्स",
+      "notifications": "सूचनाएं",
+      "dataExport": "डेटा निर्यात",
+      "language": "भाषा"
+    },
+    "language": {
+      "title": "भाषा प्राथमिकताएं",
+      "description": "अपनी पसंदीदा भाषा चुनें",
+      "current": "वर्तमान भाषा"
+    },
+    "save": "परिवर्तन सहेजें",
+    "cancel": "रद्द करें"
+  },
+  "login": {
+    "title": "लॉगिन",
+    "subtitle": "अपने जल गुणवत्ता डैशबोर्ड तक पहुंचें",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "signIn": "साइन इन",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "noAccount": "खाता नहीं है?",
+    "signUp": "साइन अप"
+  },
+  "common": {
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "delete": "हटाएं",
+    "edit": "संपादित करें",
+    "view": "देखें",
+    "close": "बंद करें",
+    "back": "वापस",
+    "next": "अगला",
+    "previous": "पिछला",
+    "search": "खोजें",
+    "filter": "फ़िल्टर करें",
+    "sort": "क्रमबद्ध करें",
+    "export": "निर्यात करें",
+    "import": "आयात करें",
+    "refresh": "रीफ्रेश करें"
+  },
+  "languages": {
+    "en": "English",
+    "as": "অসমীয়া",
+    "bn": "বাংলা",
+    "hi": "हिन्दी"
+  }
+}
