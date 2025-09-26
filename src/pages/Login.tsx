@@ -1,12 +1,14 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Droplets, Mail, Lock, Eye, EyeOff } from "lucide-react";
+import logoImage from "@/assets/logo.jpg";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
 import { useTranslation } from "react-i18next";
+import BackNavigation from "@/components/BackNavigation";
 
 const Login = () => {
   const { t } = useTranslation();
@@ -22,15 +24,33 @@ const Login = () => {
   };
 
   return (
-    <div className="min-h-screen bg-background flex items-center justify-center p-4">
+    <div className="min-h-screen bg-background flex items-center justify-center p-4 relative">
       <div className="w-full max-w-md space-y-8 animate-fade-in">
+        {/* Back Navigation - Enhanced */}
+        <div className="absolute top-4 left-4 z-10">
+          <BackNavigation 
+            showText={true} 
+            className="bg-card/80 backdrop-blur-sm border shadow-lg hover:bg-card/90 transition-all duration-200" 
+          />
+        </div>
+        
         {/* Logo and Header */}
-        <div className="text-center space-y-4">
-          <Link to="/" className="inline-flex items-center space-x-2 group">
-            <div className="gradient-primary p-3 rounded-xl">
-              <Droplets className="h-8 w-8 text-primary-foreground" />
+        <div className="text-center space-y-6">
+          {/* Large Logo */}
+          <div className="flex justify-center">
+            <div className="relative">
+              <img 
+                src={logoImage} 
+                alt="Nero Square Logo" 
+                className="h-20 w-20 rounded-2xl object-cover shadow-2xl ring-4 ring-primary/10"
+              />
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-tr from-primary/20 to-transparent"></div>
             </div>
-            <span className="text-2xl font-bold gradient-primary bg-clip-text text-transparent">
+          </div>
+          
+          {/* Brand Name and Link */}
+          <Link to="/" className="inline-flex items-center space-x-3 group hover:opacity-80 transition-opacity">
+            <span className="text-3xl font-bold gradient-primary bg-clip-text text-transparent">
               {t('app.title')}
             </span>
           </Link>

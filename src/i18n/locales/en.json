@@ -1,15 +1,16 @@
 {
-  "app": {
-    "title": "Nero Square",
-    "description": "Water Quality Analysis Platform"
-  },
   "navigation": {
     "dashboard": "Dashboard",
     "analysis": "Analysis",
-    "learning": "Learning",
+    "learning": "Learning Center",
     "liveMonitor": "Live Monitor",
     "settings": "Settings",
-    "login": "Login"
+    "login": "Login",
+    "back": "Back"
+  },
+  "app": {
+    "title": "Nero Square",
+    "description": "Water Quality Analysis Platform"
   },
   "dashboard": {
     "title": "Water Quality Dashboard",
@@ -71,8 +72,101 @@
     }
   },
   "learning": {
-    "title": "Learning Center",
-    "subtitle": "Expand your knowledge about water quality testing and analysis",
+    "title": "Water Treatment Learning Center",
+    "subtitle": "Master water treatment technologies, learn from expert tutorials, and stay updated with the latest in water quality science",
+    "treatmentMethods": {
+      "title": "Water Treatment Methods",
+      "efficiency": "Efficiency",
+      "applications": "Applications",
+      "pros": "Advantages",
+      "cons": "Disadvantages",
+      "learnMore": "Learn More",
+      "backToLearning": "Back to Learning",
+      "howItWorks": "How It Works",
+      "effectivenessAgainst": "Effectiveness Against Contaminants",
+      "keyComponents": "Key Components",
+      "costRange": "Cost Range",
+      "maintenance": "Maintenance",
+      "bestFor": "Best For",
+      "installation": "Installation",
+      "advantages": "Advantages",
+      "limitations": "Limitations",
+      "contaminants": {
+        "bacteria": "Bacteria",
+        "viruses": "Viruses", 
+        "chemicals": "Chemicals",
+        "heavyMetals": "Heavy Metals"
+      },
+      "methods": {
+        "reverseOsmosis": {
+          "title": "Reverse Osmosis (RO)",
+          "description": "Removes dissolved salts, minerals, and contaminants through semi-permeable membrane filtration.",
+          "efficiency": "99%",
+          "applications": ["Desalination", "Industrial", "Residential"],
+          "pros": ["Removes most contaminants", "Consistent quality"],
+          "cons": ["Wastes water", "Removes beneficial minerals"],
+          "process": "Water is forced through a semi-permeable membrane under high pressure, separating pure water from contaminants.",
+          "components": ["Pre-filters", "RO membrane", "Storage tank", "Post-filters"],
+          "maintenance": "Replace filters every 6-12 months, membrane every 2-3 years",
+          "cost": "$200-$800 for residential systems",
+          "bestFor": ["High TDS water", "Saltwater conversion", "Industrial processes"],
+          "installation": "Requires plumbing modifications and electricity"
+        },
+        "uvDisinfection": {
+          "title": "UV Disinfection",
+          "description": "Uses ultraviolet light to destroy bacteria, viruses, and other microorganisms.",
+          "efficiency": "99.9%",
+          "applications": ["Municipal", "Healthcare", "Food Industry"],
+          "pros": ["No chemicals needed", "Fast treatment", "Environmentally safe"],
+          "cons": ["No residual protection", "Requires pre-filtration"],
+          "process": "UV-C light at 254nm wavelength disrupts DNA/RNA of microorganisms, preventing reproduction.",
+          "components": ["UV lamp", "Quartz sleeve", "Ballast", "Chamber"],
+          "maintenance": "Replace UV lamp annually, clean quartz sleeve monthly",
+          "cost": "$150-$500 for residential systems",
+          "bestFor": ["Microbial contamination", "Well water", "Post-filtration disinfection"],
+          "installation": "Simple plumbing connection with electrical supply"
+        },
+        "activatedCarbon": {
+          "title": "Activated Carbon Filtration",
+          "description": "Adsorbs organic compounds, chlorine, and improves taste and odor.",
+          "efficiency": "85%",
+          "applications": ["Household", "Industrial", "Aquarium"],
+          "pros": ["Improves taste/odor", "Cost effective", "Easy maintenance"],
+          "cons": ["Doesn't remove bacteria", "Requires replacement"],
+          "process": "Porous carbon material adsorbs contaminants through physical and chemical attraction.",
+          "components": ["Carbon block/granules", "Housing", "Pre/post filters"],
+          "maintenance": "Replace carbon filter every 3-6 months depending on usage",
+          "cost": "$20-$200 for replacement filters",
+          "bestFor": ["Chlorine removal", "Taste/odor improvement", "Organic contaminants"],
+          "installation": "Easy replacement in existing systems"
+        },
+        "chlorination": {
+          "title": "Chlorination",
+          "description": "Chemical disinfection using chlorine to eliminate pathogens and provide residual protection.",
+          "efficiency": "95%",
+          "applications": ["Municipal", "Swimming pools", "Emergency"],
+          "pros": ["Residual protection", "Cost effective", "Proven technology"],
+          "cons": ["Chemical taste", "Byproduct formation", "Not effective against all pathogens"],
+          "process": "Chlorine oxidizes cell walls of microorganisms and provides residual disinfection.",
+          "components": ["Chlorine source", "Contact chamber", "Monitoring system", "Storage"],
+          "maintenance": "Regular chlorine level monitoring and system cleaning",
+          "cost": "$50-$300 for equipment plus ongoing chemical costs",
+          "bestFor": ["Municipal treatment", "Emergency disinfection", "Large-scale systems"],
+          "installation": "Professional installation recommended for safety"
+        }
+      }
+    },
+    "videoTutorials": {
+      "title": "Video Tutorials",
+      "watchNow": "Watch Now",
+      "views": "views",
+      "duration": "Duration"
+    },
+    "articles": {
+      "title": "Latest Articles",
+      "readTime": "min read",
+      "readMore": "Read More"
+    },
     "modules": {
       "basics": {
         "title": "Water Quality Basics",
@@ -100,6 +194,8 @@
     "subtitle": "Real-time water quality monitoring",
     "currentReadings": "Current Readings",
     "lastUpdated": "Last updated",
+    "liveIndicator": "LIVE",
+    "refreshData": "Refresh Data",
     "alerts": {
       "title": "Active Alerts",
       "noAlerts": "No active alerts"
@@ -132,6 +228,20 @@
     "noAccount": "Don't have an account?",
     "signUp": "Sign Up"
   },
+  "chatbot": {
+    "title": "Water Quality Assistant",
+    "placeholder": "Ask about water quality, treatment methods, or testing...",
+    "send": "Send",
+    "welcome": "Hi! I'm your water quality assistant. Ask me anything about water analysis, treatment methods, or water quality parameters!",
+    "responses": {
+      "ph": "pH measures water acidity/alkalinity. Optimal drinking water pH is 6.5-8.5. Low pH can corrode pipes, high pH tastes bitter and can cause scaling.",
+      "tds": "TDS (Total Dissolved Solids) measures dissolved minerals in water. WHO recommends <500 mg/L for drinking water. High TDS affects taste; very low TDS lacks essential minerals.",
+      "turbidity": "Turbidity measures water cloudiness. Should be <1 NTU for drinking water. High turbidity can harbor bacteria and reduce disinfection effectiveness.",
+      "treatment": "Common water treatment methods: Filtration (removes particles), UV treatment (kills pathogens), RO (removes dissolved solids), and chlorination (disinfection).",
+      "default": "I can help with water quality parameters like pH, TDS, turbidity, chlorine levels, and treatment methods. What specific aspect interests you?",
+      "error": "I'm sorry, I encountered an error. Please try asking your question again."
+    }
+  },
   "common": {
     "loading": "Loading...",
     "error": "Error",
@@ -147,10 +257,23 @@
     "previous": "Previous",
     "search": "Search",
     "filter": "Filter",
+    "filters": "Filters",
     "sort": "Sort",
     "export": "Export",
     "import": "Import",
-    "refresh": "Refresh"
+    "refresh": "Refresh",
+    "show": "Show",
+    "hide": "Hide",
+    "clearFilters": "Clear Filters",
+    "status": "Status",
+    "all": "All",
+    "excellent": "Excellent",
+    "good": "Good",
+    "warning": "Warning",
+    "critical": "Critical",
+    "searchParameters": "Search parameters...",
+    "showing": "Showing",
+    "parameters": "parameters"
   },
   "languages": {
     "en": "English",

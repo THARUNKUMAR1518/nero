@@ -1,13 +1,14 @@
-import { Activity, Droplets, AlertTriangle, TrendingUp, Eye, BookOpen, BarChart3 } from "lucide-react";
+import { Activity, Droplets, AlertTriangle, TrendingUp, Eye, BookOpen, BarChart3, Settings, Bell } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import heroImage from "@/assets/hero-dashboard.jpg";
 
 const Dashboard = () => {
   const { t } = useTranslation();
+  const navigate = useNavigate();
   
   const metrics = [
     {
@@ -74,6 +75,59 @@ const Dashboard = () => {
     { id: 3, message: "Turbidity spike in Zone A", severity: "error", time: "6 hours ago" },
   ];
 
+  // Enhanced alert data for the alerts page
+  const allAlerts = [
+    { id: 1, message: "High TDS detected in Sample #1247", severity: "warning", time: "2 hours ago", location: "Zone B", parameter: "TDS", value: "520 mg/L" },
+    { id: 2, message: "pH level optimal in all regions", severity: "success", time: "4 hours ago", location: "All Zones", parameter: "pH", value: "7.2" },
+    { id: 3, message: "Turbidity spike in Zone A", severity: "error", time: "6 hours ago", location: "Zone A", parameter: "Turbidity", value: "4.2 NTU" },
+    { id: 4, message: "Chlorine levels below threshold", severity: "warning", time: "8 hours ago", location: "Zone C", parameter: "Chlorine", value: "0.15 mg/L" },
+    { id: 5, message: "Temperature within normal range", severity: "success", time: "12 hours ago", location: "All Zones", parameter: "Temperature", value: "22°C" },
+    { id: 6, message: "Bacterial count elevated", severity: "error", time: "1 day ago", location: "Zone D", parameter: "E.coli", value: "15 CFU/100mL" },
+  ];
+
+  // System health data
+  const systemMetrics = [
+    { name: "Sensor Network", value: 98, status: "Excellent", color: "success" },
+    { name: "Data Processing", value: 95, status: "Very Good", color: "success" },
+    { name: "Storage Capacity", value: 78, status: "Good", color: "warning" },
+    { name: "Network Connectivity", value: 92, status: "Very Good", color: "success" },
+    { name: "Power Supply", value: 100, status: "Optimal", color: "success" },
+    { name: "Backup Systems", value: 85, status: "Good", color: "success" },
+  ];
+
+  const handleViewAllAlerts = () => {
+    // Create alerts page content and navigate
+    const alertsPageData = {
+      alerts: allAlerts,
+      totalAlerts: allAlerts.length,
+      criticalAlerts: allAlerts.filter(alert => alert.severity === "error").length,
+      warningAlerts: allAlerts.filter(alert => alert.severity === "warning").length,
+    };
+    
+    // Store in sessionStorage for the alerts page
+    sessionStorage.setItem('alertsData', JSON.stringify(alertsPageData));
+    
+    // Navigate to analysis page with alerts tab
+    navigate('/analysis', { state: { activeTab: 'alerts' } });
+  };
+
+  const handleSystemDetails = () => {
+    // Create system details data and navigate
+    const systemData = {
+      metrics: systemMetrics,
+      lastUpdated: new Date().toISOString(),
+      overallHealth: 91,
+      uptime: "99.9%",
+      maintenanceScheduled: "Next maintenance: March 15, 2025",
+    };
+    
+    // Store in sessionStorage for the system page
+    sessionStorage.setItem('systemData', JSON.stringify(systemData));
+    
+    // Navigate to settings page with system tab
+    navigate('/settings', { state: { activeTab: 'system' } });
+  };
+
   return (
     <div className="min-h-screen bg-background">
       <main className="container mx-auto px-4 py-8 space-y-8">
@@ -82,7 +136,7 @@ const Dashboard = () => {
           <div className="absolute inset-0">
             <img 
               src={heroImage} 
-              alt="Water Quality Monitoring Dashboard" 
+              alt="Water Quality Monitoring" 
               className="w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-black/40"></div>
@@ -95,12 +149,16 @@ const Dashboard = () => {
               {t('dashboard.subtitle')}
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center pt-6">
-              <Button size="lg" className="bg-white text-primary hover:bg-white/90">
-                {t('dashboard.getStarted')}
-              </Button>
-              <Button size="lg" variant="outline" className="text-white border-white hover:bg-white/10">
-                {t('dashboard.viewAll')}
-              </Button>
+              <Link to="/analysis">
+                <Button size="lg" className="bg-white text-black dark:text-primary hover:bg-white/90 w-full sm:w-auto">
+                  {t('dashboard.getStarted')}
+                </Button>
+              </Link>
+              <Link to="/live-data">
+                <Button size="lg" variant="outline" className="text-black dark:text-white border-white hover:bg-white/10 w-full sm:w-auto">
+                  {t('dashboard.viewAll')}
+                </Button>
+              </Link>
             </div>
           </div>
         </div>
@@ -174,7 +232,12 @@ const Dashboard = () => {
                   </div>
                 </div>
               ))}
-              <Button variant="outline" className="w-full">
+              <Button 
+                variant="outline" 
+                className="w-full hover:bg-warning/10 hover:border-warning/50 transition-colors"
+                onClick={handleViewAllAlerts}
+              >
+                <Bell className="h-4 w-4 mr-2" />
                 View All Alerts
               </Button>
             </CardContent>
@@ -210,7 +273,12 @@ const Dashboard = () => {
                 </div>
                 <Progress value={78} className="h-2" />
               </div>
-              <Button variant="outline" className="w-full">
+              <Button 
+                variant="outline" 
+                className="w-full hover:bg-success/10 hover:border-success/50 transition-colors"
+                onClick={handleSystemDetails}
+              >
+                <Settings className="h-4 w-4 mr-2" />
                 System Details
               </Button>
             </CardContent>

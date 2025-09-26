@@ -5,6 +5,8 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { useTranslation } from "react-i18next";
 import LanguageSwitcher from "./LanguageSwitcher";
+import { ThemeToggle } from "./ThemeToggle";
+import logoImage from "@/assets/logo.jpg";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -31,8 +33,12 @@ const Header = () => {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 group">
-            <div className="gradient-primary p-2 rounded-lg">
-              <Droplets className="h-6 w-6 text-primary-foreground" />
+            <div className="relative">
+              <img 
+                src={logoImage} 
+                alt="Nero Square Logo" 
+                className="h-10 w-10 rounded-lg object-cover transition-transform group-hover:scale-105"
+              />
             </div>
             <span className="text-xl font-bold bg-gradient-primary bg-clip-text text-transparent">
               {t('app.title')}
@@ -57,9 +63,10 @@ const Header = () => {
             ))}
           </div>
 
-          {/* Language Switcher, Login Button & Mobile Menu */}
+          {/* Language Switcher, Theme Toggle, Login Button & Mobile Menu */}
           <div className="flex items-center space-x-2">
             <LanguageSwitcher />
+            <ThemeToggle />
             <Link to="/login">
               <Button variant="outline" size="sm" className="hidden sm:flex">
                 <User className="h-4 w-4 mr-2" />

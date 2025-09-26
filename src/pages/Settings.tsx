@@ -1,14 +1,21 @@
-import { useState } from "react";
-import { Settings as SettingsIcon, Globe, Bell, User, Shield, Download, Upload } from "lucide-react";
+import { useState, useEffect } from "react";
+import { Settings as SettingsIcon, Bell, User, Shield, Download, Upload, Activity, Server, HardDrive, Wifi } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Separator } from "@/components/ui/separator";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { Progress } from "@/components/ui/progress";
+import { useTranslation } from "react-i18next";
+import { useLocation } from "react-router-dom";
+import BackNavigation from "@/components/BackNavigation";
 
 const Settings = () => {
-  const [language, setLanguage] = useState("english");
+  const { t } = useTranslation();
+  const location = useLocation();
+  const [activeTab, setActiveTab] = useState("settings");
+  const [systemData, setSystemData] = useState<any>(null);
   const [notifications, setNotifications] = useState({
     qualityAlerts: true,
     systemUpdates: true,
@@ -16,12 +23,16 @@ const Settings = () => {
     maintenanceReminders: true,
   });
 
-  const languages = [
-    { code: "english", name: "English", flag: "🇺🇸" },
-    { code: "assamese", name: "অসমীয়া (Assamese)", flag: "🇮🇳" },
-    { code: "bengali", name: "বাংলা (Bengali)", flag: "🇧🇩" },
-    { code: "hindi", name: "हिन्दी (Hindi)", flag: "🇮🇳" },
-  ];
+  // Check if we're coming from dashboard with system data
+  useEffect(() => {
+    if (location.state?.activeTab === 'system') {
+      setActiveTab('system');
+      const storedSystemData = sessionStorage.getItem('systemData');
+      if (storedSystemData) {
+        setSystemData(JSON.parse(storedSystemData));
+      }
+    }
+  }, [location.state]);
 
   const handleNotificationChange = (key: keyof typeof notifications) => {
     setNotifications(prev => ({ ...prev, [key]: !prev[key] }));
@@ -30,62 +41,34 @@ const Settings = () => {
   return (
     <div className="min-h-screen bg-background">
       <main className="container mx-auto px-4 py-8 space-y-8">
+        {/* Back Navigation */}
+        <BackNavigation />
+        
         {/* Header */}
         <div className="text-center space-y-4">
           <h1 className="text-4xl font-bold gradient-primary bg-clip-text text-transparent">
-            Settings & Preferences
+            {t('settings.title')}
           </h1>
           <p className="text-xl text-muted-foreground">
-            Customize your water quality monitoring experience
+            {t('settings.subtitle')}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {/* Language Preferences */}
-          <Card className="data-card">
-            <CardHeader>
-              <CardTitle className="flex items-center gap-2">
-                <Globe className="h-5 w-5" />
-                Language Preferences
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="space-y-6">
-              <div className="space-y-3">
-                <Label htmlFor="language-select">Interface Language</Label>
-                <Select value={language} onValueChange={setLanguage}>
-                  <SelectTrigger id="language-select">
-                    <SelectValue />
-                  </SelectTrigger>
-                  <SelectContent>
-                    {languages.map((lang) => (
-                      <SelectItem key={lang.code} value={lang.code}>
-                        <div className="flex items-center gap-2">
-                          <span>{lang.flag}</span>
-                          <span>{lang.name}</span>
-                        </div>
-                      </SelectItem>
-                    ))}
-                  </SelectContent>
-                </Select>
-              </div>
+        <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
+          <TabsList className="grid w-full grid-cols-2 h-auto">
+            <TabsTrigger value="settings" className="py-3 px-4">
+              <SettingsIcon className="h-4 w-4 mr-2" />
+              Application Settings
+            </TabsTrigger>
+            <TabsTrigger value="system" className="py-3 px-4">
+              <Server className="h-4 w-4 mr-2" />
+              System Details
+            </TabsTrigger>
+          </TabsList>
 
-              <div className="space-y-3">
-                <h4 className="font-medium">Regional Settings</h4>
-                <div className="space-y-2 text-sm text-muted-foreground">
-                  <p>• Date format: DD/MM/YYYY</p>
-                  <p>• Time format: 24-hour</p>
-                  <p>• Temperature: Celsius (°C)</p>
-                  <p>• Number format: Indian</p>
-                </div>
-              </div>
-
-              <Button className="w-full gradient-primary">
-                Apply Language Settings
-              </Button>
-            </CardContent>
-          </Card>
-
-          {/* Notification Settings */}
+          <TabsContent value="settings" className="space-y-6">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              {/* Notification Settings */}
           <Card className="data-card">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
@@ -285,16 +268,15 @@ const Settings = () => {
               </div>
             </CardContent>
           </Card>
-        </div>
 
-        {/* System Information */}
-        <Card className="data-card">
-          <CardHeader>
-            <CardTitle className="flex items-center gap-2">
-              <SettingsIcon className="h-5 w-5" />
-              System Information
-            </CardTitle>
-          </CardHeader>
+              {/* System Information */}
+              <Card className="data-card">
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <SettingsIcon className="h-5 w-5" />
+                    System Information
+                  </CardTitle>
+                </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
               <div className="text-center space-y-2">
@@ -336,8 +318,123 @@ const Settings = () => {
                 </Button>
               </div>
             </div>
-          </CardContent>
-        </Card>
+                </CardContent>
+              </Card>
+            </div>
+          </TabsContent>
+
+          {/* System Details Tab */}
+          <TabsContent value="system" className="space-y-6">
+            {systemData ? (
+              <>
+                {/* System Health Overview */}
+                <Card>
+                  <CardHeader>
+                    <CardTitle className="flex items-center gap-2">
+                      <Activity className="h-5 w-5 text-success" />
+                      System Health Overview
+                    </CardTitle>
+                    <p className="text-muted-foreground">
+                      Overall system health: <span className="font-semibold text-success">{systemData.overallHealth}%</span>
+                    </p>
+                  </CardHeader>
+                  <CardContent>
+                    <div className="space-y-6">
+                      {systemData.metrics.map((metric: any, index: number) => (
+                        <div key={index} className="space-y-2">
+                          <div className="flex justify-between items-center">
+                            <span className="font-medium">{metric.name}</span>
+                            <div className="flex items-center gap-2">
+                              <span className={`text-sm font-medium ${
+                                metric.color === 'success' ? 'text-success' :
+                                metric.color === 'warning' ? 'text-warning' : 'text-destructive'
+                              }`}>
+                                {metric.status}
+                              </span>
+                              <span className="text-sm text-muted-foreground">{metric.value}%</span>
+                            </div>
+                          </div>
+                          <Progress value={metric.value} className="h-2" />
+                        </div>
+                      ))}
+                    </div>
+                  </CardContent>
+                </Card>
+
+                {/* System Information */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <Card>
+                    <CardHeader>
+                      <CardTitle className="flex items-center gap-2">
+                        <Server className="h-5 w-5" />
+                        System Information
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent className="space-y-4">
+                      <div className="space-y-2">
+                        <div className="flex justify-between">
+                          <span className="text-muted-foreground">System Uptime</span>
+                          <span className="font-medium">{systemData.uptime}</span>
+                        </div>
+                        <div className="flex justify-between">
+                          <span className="text-muted-foreground">Last Updated</span>
+                          <span className="font-medium">
+                            {new Date(systemData.lastUpdated).toLocaleString()}
+                          </span>
+                        </div>
+                        <div className="flex justify-between">
+                          <span className="text-muted-foreground">Maintenance</span>
+                          <span className="font-medium text-warning">
+                            {systemData.maintenanceScheduled}
+                          </span>
+                        </div>
+                      </div>
+                    </CardContent>
+                  </Card>
+
+                  <Card>
+                    <CardHeader>
+                      <CardTitle className="flex items-center gap-2">
+                        <HardDrive className="h-5 w-5" />
+                        Performance Metrics
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent className="space-y-4">
+                      <div className="grid grid-cols-2 gap-4 text-center">
+                        <div className="space-y-1">
+                          <p className="text-2xl font-bold text-success">98%</p>
+                          <p className="text-xs text-muted-foreground">Sensor Network</p>
+                        </div>
+                        <div className="space-y-1">
+                          <p className="text-2xl font-bold text-primary">2.4M</p>
+                          <p className="text-xs text-muted-foreground">Data Points</p>
+                        </div>
+                        <div className="space-y-1">
+                          <p className="text-2xl font-bold text-warning">78%</p>
+                          <p className="text-xs text-muted-foreground">Storage Used</p>
+                        </div>
+                        <div className="space-y-1">
+                          <p className="text-2xl font-bold text-success">99.9%</p>
+                          <p className="text-xs text-muted-foreground">Uptime</p>
+                        </div>
+                      </div>
+                    </CardContent>
+                  </Card>
+                </div>
+              </>
+            ) : (
+              <Card>
+                <CardContent className="p-8 text-center">
+                  <Server className="h-12 w-12 text-muted-foreground mx-auto mb-4" />
+                  <h3 className="text-lg font-semibold mb-2">No System Data</h3>
+                  <p className="text-muted-foreground">
+                    Navigate from the dashboard to view detailed system information.
+                  </p>
+                </CardContent>
+              </Card>
+            )}
+          </TabsContent>
+        </Tabs>
       </main>
     </div>
   );

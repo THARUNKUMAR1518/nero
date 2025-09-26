@@ -216,3 +216,161 @@
     transform: translateY(-10px);
   }
 }
+
+@keyframes draw {
+  from {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dasharray: 1000;
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile-First Responsive Design */
+@layer utilities {
+  /* Mobile-optimized containers */
+  .mobile-container {
+    @apply px-3 py-4 sm:px-4 sm:py-6 md:px-6 md:py-8;
+  }
+  
+  .mobile-hero {
+    @apply px-4 py-8 sm:px-6 sm:py-12 md:px-8 md:py-16;
+  }
+  
+  .mobile-grid {
+    @apply grid gap-3 sm:gap-4 md:gap-6;
+  }
+  
+  .mobile-card {
+    @apply p-3 sm:p-4 md:p-6;
+  }
+  
+  /* Mobile text sizes */
+  .mobile-title {
+    @apply text-2xl sm:text-3xl md:text-4xl lg:text-5xl;
+  }
+  
+  .mobile-subtitle {
+    @apply text-base sm:text-lg md:text-xl;
+  }
+  
+  .mobile-text {
+    @apply text-sm sm:text-base;
+  }
+  
+  /* Theme-aware text colors */
+  .theme-text-primary {
+    @apply text-foreground dark:text-foreground;
+  }
+  
+  .theme-text-secondary {
+    @apply text-muted-foreground dark:text-muted-foreground;
+  }
+  
+  .theme-text-accent {
+    @apply text-primary dark:text-primary;
+  }
+  
+  /* Mobile-specific spacing */
+  .mobile-space-y {
+    @apply space-y-3 sm:space-y-4 md:space-y-6 lg:space-y-8;
+  }
+  
+  .mobile-gap {
+    @apply gap-3 sm:gap-4 md:gap-6;
+  }
+}
+
+/* Enhanced Chat Interface Animations */
+@keyframes messageSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fullPageSlideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes typing {
+  0%, 60%, 100% {
+    transform: translateY(0);
+  }
+  30% {
+    transform: translateY(-10px);
+  }
+}
+
+.chat-message {
+  animation: messageSlideIn 0.3s ease-out;
+}
+
+.fullpage-chat {
+  animation: fullPageSlideIn 0.2s ease-out;
+}
+
+.typing-indicator {
+  animation: typing 1.4s infinite ease-in-out;
+}
+
+/* Smooth scrolling for chat messages */
+.chat-scroll {
+  scroll-behavior: smooth;
+}
+
+/* Mobile-specific breakpoint adjustments */
+@media (max-width: 640px) {
+  /* Reduce chart sizes on mobile */
+  .chart-container {
+    height: 200px !important;
+  }
+  
+  /* Compact hero sections */
+  .hero-compact {
+    padding: 2rem 1rem !important;
+  }
+  
+  /* Smaller buttons on mobile */
+  .mobile-btn {
+    @apply px-3 py-2 text-sm;
+  }
+  
+  /* Reduce card shadows on mobile */
+  .data-card {
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+  }
+  
+  /* Full page chat mobile optimizations */
+  .fullpage-chat {
+    @apply p-0;
+  }
+  
+  .chat-message {
+    @apply max-w-[85%];
+  }
+}

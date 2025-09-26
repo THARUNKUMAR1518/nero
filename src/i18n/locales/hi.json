@@ -6,10 +6,11 @@
   "navigation": {
     "dashboard": "डैशबोर्ड",
     "analysis": "विश्लेषण",
-    "learning": "सीखना",
+    "learning": "शिक्षा केंद्र",
     "liveMonitor": "लाइव मॉनिटर",
     "settings": "सेटिंग्स",
-    "login": "लॉगिन"
+    "login": "लॉगिन",
+    "back": "पीछे"
   },
   "dashboard": {
     "title": "जल गुणवत्ता डैशबोर्ड",
@@ -100,6 +101,8 @@
     "subtitle": "वास्तविक समय जल गुणवत्ता निगरानी",
     "currentReadings": "वर्तमान रीडिंग",
     "lastUpdated": "अंतिम अपडेट",
+    "liveIndicator": "लाइव",
+    "refreshData": "डेटा रीफ्रेश करें",
     "alerts": {
       "title": "सक्रिय चेतावनियां",
       "noAlerts": "कोई सक्रिय चेतावनी नहीं"

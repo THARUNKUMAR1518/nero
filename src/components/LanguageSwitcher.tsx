@@ -11,7 +11,7 @@ import { Button } from '@/components/ui/button';
 const languages = [
   { code: 'en', name: 'English', flag: '🇺🇸' },
   { code: 'as', name: 'অসমীয়া (Assamese)', flag: '🇮🇳' },
-  { code: 'bn', name: 'বাংলা (Bengali)', flag: '🇧🇩' },
+  { code: 'bn', name: 'বাংলা (Bengali)', flag: '🇮🇳' },
   { code: 'hi', name: 'हिन्दी (Hindi)', flag: '🇮🇳' },
 ];
 

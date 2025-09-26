@@ -6,10 +6,11 @@
   "navigation": {
     "dashboard": "ড্যাশবোর্ড",
     "analysis": "বিশ্লেষণ",
-    "learning": "শিক্ষা",
+    "learning": "শিক্ষা কেন্দ্র",
     "liveMonitor": "লাইভ মনিটর",
     "settings": "সেটিংস",
-    "login": "লগইন"
+    "login": "লগইন",
+    "back": "পিছনে"
   },
   "dashboard": {
     "title": "জল গুণমান ড্যাশবোর্ড",
@@ -100,6 +101,8 @@
     "subtitle": "রিয়েল-টাইম জল গুণমান পর্যবেক্ষণ",
     "currentReadings": "বর্তমান পাঠ",
     "lastUpdated": "সর্বশেষ আপডেট",
+    "liveIndicator": "লাইভ",
+    "refreshData": "ডেটা রিফ্রেশ করুন",
     "alerts": {
       "title": "সক্রিয় সতর্কতা",
       "noAlerts": "কোনো সক্রিয় সতর্কতা নেই"
